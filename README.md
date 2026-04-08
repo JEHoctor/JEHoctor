@@ -29,6 +29,7 @@ Other bullets I could add one day:
 
 ## Selected Repos
 
+- [Run LLMs locally in a terminal or a browser with multiple back ends](https://github.com/JEHoctor/RAG-demo). Soon I will integrate [llmfit](https://github.com/JEHoctor/llmfit-pypi) (via my own repackaging project) for model selection.
 - [My blog automation](https://github.com/JEHoctor/james.hoctor.xyz). I'm planning to write about how I automate my blog soon. The automation code is already published here.
 - [Advent of Code 2020 solutions in Python](https://github.com/alinajadebarnett/AoC2020), a project with [Alina Jade Barnett](https://github.com/alinajadebarnett). We list our completion time for each problem in the readme. I never expected that we would be ranked 80th on the global leaderboard for one problem!
 - [Banner image generator in Python](https://github.com/JEHoctor/LinkedIn-Cover-Image). This is what I used to make the banner for this readme, my banner on LinkedIn, my banner on Thingiverse, etc. Now with Gaussian process noise!
