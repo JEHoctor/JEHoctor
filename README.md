@@ -11,7 +11,7 @@ Hi, I'm James Hoctor. I am a Machine Learning Engineer and Data Scientist with e
 - 🔭 I’m currently working on projects in topic modeling, sentiment analysis, and document classification
 -->
 - 🌐 [My website](https://james.hoctor.xyz/)
-- 🌐 [My old website](https://jehoctor.github.io/), which is still a good way to explore my presence online 
+<!-- - 🌐 [My old website](https://jehoctor.github.io/), which is still a good way to explore my presence online -->
 - ⚡ Fun fact: My GitHub bio contains code written in [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). You can run it with an interpreter such as [beef](https://github.com/andreabolognani/beef?tab=readme-ov-file).
 - 📫 How to reach me: send a connection request to [my account on LinkedIn](https://www.linkedin.com/in/james-hoctor/). Mention "GitHub profile" in the message so that I'm sure to see it.
 
