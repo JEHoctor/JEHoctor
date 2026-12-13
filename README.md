@@ -10,6 +10,7 @@ Hi, I'm James Hoctor. I am a Machine Learning Engineer and Data Scientist with e
 - 🔭 I’m currently working on personal projects relating to large language models and fault-tolerant neural networks
 - 🔭 I’m currently working on projects in topic modeling, sentiment analysis, and document classification
 -->
+- 🔭 I’m currently working on [expectation-isotonic](https://github.com/JEHoctor/expectation-isotonic), Bayesian isotonic calibration for binary classifiers
 - 🌐 [My website](https://james.hoctor.xyz/)
 - ⚡ Fun fact: My GitHub bio contains code written in [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck). You can run it with an interpreter such as [beef](https://github.com/andreabolognani/beef?tab=readme-ov-file).
 - 📫 How to reach me: send a connection request to [my account on LinkedIn](https://www.linkedin.com/in/james-hoctor/). Mention "GitHub profile" in the message so that I'm sure to see it.
@@ -28,6 +29,7 @@ Other bullets I could add one day:
 
 ## Selected Repos
 
+- [expectation-isotonic](https://github.com/JEHoctor/expectation-isotonic): post-hoc calibration for binary classifiers that replaces the isotonic regression point estimate with the posterior mean under a uniform prior on monotone curves. The library Gibbs-samples the posterior, and a workbench evaluates it on the [CalArena](https://huggingface.co/datasets/probkit/CalArena) benchmark. Branches named `ai/` hold AI-led exploratory work, such as exact posterior means and the strength of the prior.
 - [Run LLMs locally in a terminal or a browser with multiple back ends](https://github.com/JEHoctor/RAG-demo). Soon I will integrate [llmfit](https://github.com/JEHoctor/llmfit-pypi) (via my own repackaging project) for model selection.
 - [My blog automation](https://github.com/JEHoctor/james.hoctor.xyz). I'm planning to write about how I automate my blog soon. The automation code is already published here.
 - [Advent of Code 2020 solutions in Python](https://github.com/alinajadebarnett/AoC2020), a project with [Alina Jade Barnett](https://github.com/alinajadebarnett). We list our completion time for each problem in the readme. I never expected that we would be ranked 80th on the global leaderboard for one problem!
